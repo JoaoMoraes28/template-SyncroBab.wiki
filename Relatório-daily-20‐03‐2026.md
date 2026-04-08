@@ -33,4 +33,4 @@ Iniciando o protótipo de alta fidelidade.
 
 ## Pedro Henrique
 ### O que foi feito:
-Documentando a TAP do projeto.
+Foi finalizado a TAP do projeto.
