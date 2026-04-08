@@ -33,4 +33,4 @@ Iniciando o protótipo de alta fidelidade.
 
 ## Pedro Henrique
 ### O que foi feito:
-Finalizado a TAP do projeto.
+Iniciando os requisitos não funcionais do projeto.
