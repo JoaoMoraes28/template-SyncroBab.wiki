@@ -8,29 +8,29 @@
 ---
 
 ## João Victor
-### O que foi feito:
-Iniciando o Front-End do projeto.
+### O que foi feito hoje:
+Iniciando a programação das telas.
 
 ---
 
 ## Luana Mariana
-### O que foi feito:
-Iniciando o modelo conceitual do banco de dados.
+### O que foi feito hoje:
+Iniciando a modelagem conceitual do banco de dados.
 
 ---
 
 ## Gabryel Fillipe
 ### O que foi feito:
-Iniciando o Front-End do projeto.
+Iniciando a programação das telas.
 
 ---
 
 ## Rebeca Gomes
 ### O que foi feito:
-Organização do github, dailys, milestone e sprints.
+Iniciando o roteiro de testes de software.
 
 ---
 
 ## Pedro Henrique
 ### O que foi feito:
-Iniciando o modelo conceitual do banco de dados.
+Iniciando a modelagem conceitual do banco de dados.
