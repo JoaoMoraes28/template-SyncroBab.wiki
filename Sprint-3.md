@@ -1,4 +1,4 @@
-Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do front-end estático responsivo para as principais funcionalidades.
+Objetivo da Sprint: Entregar os scripts do banco de dados completo, parte das telas do front-end estático responsivo para as principais funcionalidades e documentação do swagger completa.
 
 
 ## Cronograma de entregas -  Sprint 3
