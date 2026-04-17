@@ -1,13 +1,13 @@
-Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do front-end estático responsivo para as principais funcionalidades e parte do desenvolvimento da API.
+Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-end estático responsivo com as funcionalidades em funcionamento e telas mobile em funcionamento.
 
 
 ## Cronograma de entregas -  Sprint 3
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
-> 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
-> 08/05/2026 | Base de Telas (Desktop) | Implementação do HTML/CSS das telas principais com foco no layout estático. |
-> 12/05/2026 | Responsividade | Adaptação do layout para dispositivos móveis e tablets). |
-> 15/05/2026 | Desenvolvimento da API | Construção do código back-end, integração com banco e lógica de negócio. |
+> 19/05/2026 | Desenvolvimento da API | Finalização das rotas complexas e integração total com o banco. |
+> 22/05/2026 | Base de Telas (Desktop) | Entrega final das interfaces de alta fidelidade com HTML e Tailwind. |
+> 26/05/2026 | Responsividade | Homologação do layout em múltiplos dispositivos e ajustes de fluidez. |
+> 29/05/2026 | Mobile | Refinamento da experiência mobile nativa/web e testes de usabilidade. |
 
 
 ***
@@ -15,33 +15,28 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 
 ## Detalhamento das Tarefas
 
-### 1. Roteiro de Testes
-> [ ] Casos de Teste da API: Definir cenários de sucesso (200 OK) e erro (400, 401, 404) para cada rota documentada no Swagger.
-
-> [ ] Testes de Integração: Planejar a validação da comunicação entre o Banco de Dados e as respostas da API.
-
-> [ ] Plano de Testes de UI (Telas): Criar checklist de funcionalidade das telas (ex: "Ao clicar no botão X, o formulário deve validar o campo Y").
-
-> [ ] Cenários de Borda (Edge Cases): Definir testes para entradas inválidas, como campos vazios ou formatos de dados incorretos.
+### 1. Desenvolvimento da API
+> [ ] Implementação de Consultas Complexas: Desenvolver rotas que envolvam múltiplos joins, agregações e filtros avançados (ex: relatórios ou buscas globais).
+> [ ] Integração Total com o Banco: Garantir que todas as tabelas e relacionamentos definidos no Script SQL (01/05) estejam operacionais no código.
+> [ ] Lógica de Negócio Final: Codificar as regras de validação mais rigorosas e o tratamento de erros (ex: mensagens personalizadas para o usuário).
+> [ ] Otimização de Performance: Revisar o tempo de resposta das rotas e aplicar técnicas de cache ou indexação onde necessário.
 
 
 ### 2. Base das Telas
-> [ ] Configuração do Ambiente: Instalação do Tailwind.
-
-> [ ] Layout Base (Shell): Criar containers principais. 
-
-> [ ] Componentização Estática: Construir menus, cards e formulários.
+> [ ] Fidelidade Visual Tailwind: Aplicação rigorosa de estilos finais (sombras projetadas, gradientes suaves, bordas arredondadas e micro-interações).
+> [ ] Funções das Telas Completas: Implementação de toda a lógica de interface — abertura de modais, alternância de abas (tabs), máscaras de campos (CPF, Data) e estados de carregamento.
+> [ ] Navegação Integrada: Configuração de todos os links e botões de ação para garantir que o fluxo entre telas desktop esteja 100% contínuo.
+> [ ] Feedback ao Usuário: Criação de alertas visuais (Toasts/Modais) para interações de sucesso ou erro, integrados à lógica do front-end.
 
 
 ### 3. Responsividade (Mobile-First)
-> [ ] Refatoração para Mobile: Garantir que o layout base (classes sem prefixo) atenda telas de celulares. 
+> [ ] Ajuste de Breakpoints Dinâmicos: Refino das classes sm:, md:, lg: e xl: do Tailwind para garantir transições suaves entre dispositivos.
+> [ ] Tratamento de Dados Complexos: Implementação de rolagem lateral em tabelas (overflow-x-auto) ou conversão de colunas em blocos verticais para telas menores.
+> [ ] Consistência de Respiro (Spacing): Ajuste de paddings e margens para que o conteúdo não fique "apertado" em resoluções de tablets (ex: iPad).
+> [ ] Teste de Viewport Real: Verificação da renderização em diferentes navegadores (Chrome, Safari, Edge) para garantir que o Tailwind se comporte de forma idêntica.
 
-> [ ] Ajustes de Visibilidade: Ocultar elementos desnecessários em telas menores
-
-
-### 4. Desenvolvimento da API
-> [ ] Criação das Rotas (Routing): Implementar os endpoints seguindo exatamente o que foi definido no Swagger.
-
-> [ ] Camada de Controller e Lógica: Desenvolver a lógica de processamento dos dados e regras de negócio.
-
-> [ ] Conexão com Banco de Dados (ORM/Query Builder): Implementar a persistência de dados utilizando o Script de Banco criado anteriormente.
+### 4. Mobile
+> [ ] Otimização de Touch UX: Garantir que todos os elementos clicáveis tenham o tamanho adequado (mínimo 44px) para evitar cliques acidentais.
+> [ ] Menu Adaptativo: Finalização do menu "Hambúrguer" ou barra de navegação inferior (tab bar) com transições fluidas.
+> [ ] Configuração de Teclados Móveis: Garantir que ao clicar em um campo de e-mail ou número, o smartphone abra o teclado correto automaticamente.
+> [ ] Teste de Usabilidade Final: Realizar uma "jornada do usuário" completa em um dispositivo móvel real, validando desde o login até a tarefa final do sistema.
