@@ -21,11 +21,17 @@ Objetivo da Sprint: Entregar os scripts do banco de dados completo, parte das te
 
 
 ### 2. Base das Telas
-- 
+- Estrutura de Componentes Funcionais: Organizar o HTML de forma semântica, já identificando os campos que receberão dados (ex: usar IDs ou referências claras em inputs e botões).
+- Lógica de Navegação Inicial: Implementar o funcionamento básico de botões de navegação, troca de abas (tabs) e abertura/fechamento de modais de formulário.
+- Captura de Dados (Forms): Iniciar as funções que "escutam" o que o usuário digita nos inputs, preparando os objetos que serão enviados para a API (JSON).
+- Estados Visuais de Interação: Configurar as classes do Tailwind para estados de hover, focus e disabled nos botões, dando feedback visual de que a tela já "reage" ao usuário.
 
 
 ### 3. Responsividade (Mobile-First)
-- 
+- Funções de Menu Mobile: Implementar a lógica de abertura e fechamento do menu lateral (drawer) ou menu hambúrguer, garantindo que o clique funcione em telas touch.
+- Ajuste de Comportamento Dinâmico: Garantir que modais e tabelas se adaptem funcionalmente (ex: uma tabela que vira uma lista de cards no mobile, mas mantém as mesmas funções de editar/excluir).
+- Otimização de Eventos de Toque: Iniciar a substituição ou ajuste de eventos de click para garantir que não haja atraso (delay) em dispositivos móveis.
+- Validação Visual Responsiva: Verificar se as mensagens de erro e alertas (toasts) aparecem em locais visíveis tanto no monitor quanto na tela do celular, sem cobrir campos importantes.
 
 
 ### 4. Script do Banco
