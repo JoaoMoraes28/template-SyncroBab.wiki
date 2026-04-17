@@ -1,7 +1,7 @@
 Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do front-end estático responsivo para as principais funcionalidades e parte do desenvolvimento da API.
 
 
-## Cronograma de entregas -  Sprint 3
+## Cronograma de entregas -  Sprint 4
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
