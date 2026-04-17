@@ -16,25 +16,23 @@ Objetivo da Sprint: Entregar os scripts do banco de dados completo, parte das te
 ## Detalhamento das Tarefas
 
 ### 1. Documentação do Swagger
-- Definição de Endpoints: Mapear as rotas necessárias para as telas criadas
-- Especificação de Métodos: Determinar as operações (GET, POST, PUT, DELETE) e seus respectivos códigos de status HTTP. 
+- Mapeamento de Rotas: Criar a lista de endereços (endpoints) para as telas.
+- Ações da API: Definir o que cada rota faz (criar, ler, editar, excluir) e as respostas de erro/sucesso.
 
 
 ### 2. Base das Telas
-- Estrutura de Componentes Funcionais: Organizar o HTML de forma semântica, já identificando os campos que receberão dados (ex: usar IDs ou referências claras em inputs e botões).
-- Lógica de Navegação Inicial: Implementar o funcionamento básico de botões de navegação, troca de abas (tabs) e abertura/fechamento de modais de formulário.
-- Captura de Dados (Forms): Iniciar as funções que "escutam" o que o usuário digita nos inputs, preparando os objetos que serão enviados para a API (JSON).
-- Estados Visuais de Interação: Configurar as classes do Tailwind para estados de hover, focus e disabled nos botões, dando feedback visual de que a tela já "reage" ao usuário.
-
+- Organização do HTML: Identificar campos de texto e botões com IDs para facilitar a programação.
+- Botões e Menus: Fazer os botões de navegação, abas e janelas (modais) funcionarem.
+- Entrada de Dados: Criar as funções que pegam o que o usuário digita nos formulários.
+- Visual Interativo: Usar Tailwind para mudar a cor de botões ao passar o mouse ou clicar.
 
 ### 3. Responsividade (Mobile-First)
-- Funções de Menu Mobile: Implementar a lógica de abertura e fechamento do menu lateral (drawer) ou menu hambúrguer, garantindo que o clique funcione em telas touch.
-- Ajuste de Comportamento Dinâmico: Garantir que modais e tabelas se adaptem funcionalmente (ex: uma tabela que vira uma lista de cards no mobile, mas mantém as mesmas funções de editar/excluir).
-- Otimização de Eventos de Toque: Iniciar a substituição ou ajuste de eventos de click para garantir que não haja atraso (delay) em dispositivos móveis.
-- Validação Visual Responsiva: Verificar se as mensagens de erro e alertas (toasts) aparecem em locais visíveis tanto no monitor quanto na tela do celular, sem cobrir campos importantes.
+- Layout Adaptável: Ajustar tabelas e janelas para que fiquem fáceis de usar em telas pequenas.
+- Ajuste de Toque: Melhorar os cliques para que o celular responda rápido, sem atrasos.
+- Alertas Visíveis: Garantir que mensagens de aviso apareçam no lugar certo no computador e no celular.
 
 
 ### 4. Script do Banco
 - Criação do Schema (DDL): Escrever os scripts CREATE TABLE para gerar a estrutura física no banco de dados.
-- Implementação de Constraints: Configurar índices, chaves estrangeiras (FK) e regras de integridade.
-- Scripts de Povoamento (DML/Seeds): Criar comandos INSERT com dados de teste para validar a exibição nas telas.
+- Implementação de Constraints: Configurar as chaves (FK) e regras para os dados não ficarem errados.
+- Scripts de Inserts: Criar comandos INSERT com dados de teste para validar a exibição nas telas.
