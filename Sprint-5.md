@@ -16,28 +16,26 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 ## Detalhamento das Tarefas
 
 ### 1. Desenvolvimento da API
-- Implementação de Consultas Complexas: Desenvolver rotas que envolvam múltiplos joins, agregações e filtros avançados (ex: relatórios ou buscas globais).
-- Integração Total com o Banco: Garantir que todas as tabelas e relacionamentos definidos no Script SQL (01/05) estejam operacionais no código.
-- Lógica de Negócio Final: Codificar as regras de validação mais rigorosas e o tratamento de erros (ex: mensagens personalizadas para o usuário).
-- Otimização de Performance: Revisar o tempo de resposta das rotas e aplicar técnicas de cache ou indexação onde necessário.
+- Buscas Avançadas: Criar rotas que cruzam dados de várias tabelas e usam filtros (ex: relatórios).
+- Integração com Banco: Garantir que o código da API converse perfeitamente com todas as tabelas criadas.
+- Regras de Negócio: Programar validações rígidas e mensagens de erro para o usuário.
+- Melhoria de Velocidade: Revisar o código para que as respostas da API sejam rápidas.
 
 
 ### 2. Base das Telas
-- Fidelidade Visual Tailwind: Aplicação rigorosa de estilos finais (sombras projetadas, gradientes suaves, bordas arredondadas e micro-interações).
-- Funções das Telas Completas: Implementação de toda a lógica de interface — abertura de modais, alternância de abas (tabs), máscaras de campos (CPF, Data) e estados de carregamento.
-- Navegação Integrada: Configuração de todos os links e botões de ação para garantir que o fluxo entre telas desktop esteja 100% contínuo.
-- Feedback ao Usuário: Criação de alertas visuais (Toasts/Modais) para interações de sucesso ou erro, integrados à lógica do front-end.
-
+- Visual Final: Aplicar o acabamento com Tailwind (sombras, arredondados e cores finais).
+- Telas Funcionais: Finalizar a lógica de abrir janelas (modais), trocar abas e máscaras de campos.
+- Links e Cliques: Linkar todas as páginas para que o usuário navegue pelo sistema sem erros.
+- Avisos na Tela: Criar balões de mensagem para confirmar sucessos ou mostrar erros.
 
 ### 3. Mobile
-- Otimização de Touch UX: Garantir que todos os elementos clicáveis tenham o tamanho adequado (mínimo 44px) para evitar cliques acidentais.
-- Menu Adaptativo: Finalização do menu "Hambúrguer" ou barra de navegação inferior (tab bar) com transições fluidas.
-- Configuração de Teclados Móveis: Garantir que ao clicar em um campo de e-mail ou número, o smartphone abra o teclado correto automaticamente.
-- Teste de Usabilidade Final: Realizar uma "jornada do usuário" completa em um dispositivo móvel real, validando desde o login até a tarefa final do sistema.
+- Botões Próprios para Toque: Ajustar o tamanho de ícones e botões para serem fáceis de clicar com o dedo.
+- Teclados Inteligentes: Configurar para que o celular abra o teclado de números ou e-mail automaticamente.
+- Teste Real: Usar o sistema em um celular de verdade para garantir que tudo funciona bem.
 
 
-### 4. Mobile
-- Consumo de Endpoints: Implementar as chamadas assíncronas (fetch ou axios) para conectar os componentes de UI às rotas da API finalizadas em 19/05.
-- Sincronização de Estados: Garantir que as informações enviadas pelos formulários (POST/PUT) reflitam imediatamente na tela sem necessidade de recarregar a página (UX moderna).
+### 4. Integração com a API
+- Consumo de Endpoints: Implementar as chamadas assíncronas para conectar os componentes de UI às rotas da API finalizadas em 19/05.
+- Sincronização de Estados: Garantir que as informações enviadas pelos formulários (POST/PUT) reflitam imediatamente na tela sem necessidade de recarregar a página.
 - Refinamento Mobile-First: Ajustar o comportamento de elementos dinâmicos (como modais e alertas) para que funcionem perfeitamente via toque, evitando sobreposições em telas pequenas.
-- Tratamento de Feedback e Erros: Exibir mensagens de carregamento (spinners) e notificações de erro/sucesso claras, orientando o usuário caso a conexão com a API falhe.
+- Tratamento de Feedback e Erros: Exibir mensagens de carregamento e notificações de erro/sucesso claras, orientando o usuário caso a conexão com a API falhe.
