@@ -1,0 +1,54 @@
+Objetivo da Sprint: Entregar todos os testes completo, sem nenhum erro grave, aplicativo em seu funcionamento normal e entrega do TCC.
+
+
+## Cronograma de entregas -  Sprint 3
+> Prazo  |  Atividade |  Descrição  |
+>--------|------------|-------------|
+> 02/05/2026 | Testes | Correção de bugs e validação de segurança. |
+> 05/05/2026 | Aplicativo em funcionamento | Deployment (publicação) e verificação do sistema em ambiente real. |
+> 09/05/2026 e 10/05/2026 | Apresentação do TCC | Finalização dos slides, roteiro e ensaio técnico da demonstração e apresentação oficial perante a banca. |
+
+
+***
+
+
+## Detalhamento das Tarefas
+
+### 1. Desenvolvimento da API
+> [ ] Implementação de Consultas Complexas: Desenvolver rotas que envolvam múltiplos joins, agregações e filtros avançados (ex: relatórios ou buscas globais).
+
+> [ ] Integração Total com o Banco: Garantir que todas as tabelas e relacionamentos definidos no Script SQL (01/05) estejam operacionais no código.
+
+> [ ] Lógica de Negócio Final: Codificar as regras de validação mais rigorosas e o tratamento de erros (ex: mensagens personalizadas para o usuário).
+
+> [ ] Otimização de Performance: Revisar o tempo de resposta das rotas e aplicar técnicas de cache ou indexação onde necessário.
+
+
+### 2. Base das Telas
+> [ ] Fidelidade Visual Tailwind: Aplicação rigorosa de estilos finais (sombras projetadas, gradientes suaves, bordas arredondadas e micro-interações).
+
+> [ ] Funções das Telas Completas: Implementação de toda a lógica de interface — abertura de modais, alternância de abas (tabs), máscaras de campos (CPF, Data) e estados de carregamento.
+
+> [ ] Navegação Integrada: Configuração de todos os links e botões de ação para garantir que o fluxo entre telas desktop esteja 100% contínuo.
+
+> [ ] Feedback ao Usuário: Criação de alertas visuais (Toasts/Modais) para interações de sucesso ou erro, integrados à lógica do front-end.
+
+
+### 3. Responsividade (Mobile-First)
+> [ ] Ajuste de Breakpoints Dinâmicos: Refino das classes sm:, md:, lg: e xl: do Tailwind para garantir transições suaves entre dispositivos.
+
+> [ ] Tratamento de Dados Complexos: Implementação de rolagem lateral em tabelas (overflow-x-auto) ou conversão de colunas em blocos verticais para telas menores.
+
+> [ ] Consistência de Respiro (Spacing): Ajuste de paddings e margens para que o conteúdo não fique "apertado" em resoluções de tablets (ex: iPad).
+
+> [ ] Teste de Viewport Real: Verificação da renderização em diferentes navegadores (Chrome, Safari, Edge) para garantir que o Tailwind se comporte de forma idêntica.
+
+
+### 4. Mobile
+> [ ] Otimização de Touch UX: Garantir que todos os elementos clicáveis tenham o tamanho adequado (mínimo 44px) para evitar cliques acidentais.
+
+> [ ] Menu Adaptativo: Finalização do menu "Hambúrguer" ou barra de navegação inferior (tab bar) com transições fluidas.
+
+> [ ] Configuração de Teclados Móveis: Garantir que ao clicar em um campo de e-mail ou número, o smartphone abra o teclado correto automaticamente.
+
+> [ ] Teste de Usabilidade Final: Realizar uma "jornada do usuário" completa em um dispositivo móvel real, validando desde o login até a tarefa final do sistema.
