@@ -6,8 +6,8 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 >--------|------------|-------------|
 > 19/05/2026 | Desenvolvimento da API | Finalização das rotas complexas e integração total com o banco. |
 > 22/05/2026 | Base de Telas (Desktop) | Entrega final das interfaces de alta fidelidade com HTML e Tailwind. |
-> 26/05/2026 | Responsividade | Homologação do layout em múltiplos dispositivos e ajustes de fluidez. |
-> 29/05/2026 | Mobile | Refinamento da experiência mobile nativa/web e testes de usabilidade. |
+> 26/05/2026 | Mobile | Refinamento da experiência mobile nativa/web e testes de usabilidade. |
+> 29/05/2026 | Integração com a API | Conectar as telas desenvolvidas em Tailwind com o Back-end, garantindo que a experiência seja fluida, especialmente em dispositivos móveis. |
 
 
 ***
@@ -35,17 +35,7 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 > [ ] Feedback ao Usuário: Criação de alertas visuais (Toasts/Modais) para interações de sucesso ou erro, integrados à lógica do front-end.
 
 
-### 3. Responsividade (Mobile-First)
-> [ ] Ajuste de Breakpoints Dinâmicos: Refino das classes sm:, md:, lg: e xl: do Tailwind para garantir transições suaves entre dispositivos.
-
-> [ ] Tratamento de Dados Complexos: Implementação de rolagem lateral em tabelas (overflow-x-auto) ou conversão de colunas em blocos verticais para telas menores.
-
-> [ ] Consistência de Respiro (Spacing): Ajuste de paddings e margens para que o conteúdo não fique "apertado" em resoluções de tablets (ex: iPad).
-
-> [ ] Teste de Viewport Real: Verificação da renderização em diferentes navegadores (Chrome, Safari, Edge) para garantir que o Tailwind se comporte de forma idêntica.
-
-
-### 4. Mobile
+### 3. Mobile
 > [ ] Otimização de Touch UX: Garantir que todos os elementos clicáveis tenham o tamanho adequado (mínimo 44px) para evitar cliques acidentais.
 
 > [ ] Menu Adaptativo: Finalização do menu "Hambúrguer" ou barra de navegação inferior (tab bar) com transições fluidas.
@@ -53,3 +43,13 @@ Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-e
 > [ ] Configuração de Teclados Móveis: Garantir que ao clicar em um campo de e-mail ou número, o smartphone abra o teclado correto automaticamente.
 
 > [ ] Teste de Usabilidade Final: Realizar uma "jornada do usuário" completa em um dispositivo móvel real, validando desde o login até a tarefa final do sistema.
+
+
+### 4. Mobile
+[ ] Consumo de Endpoints: Implementar as chamadas assíncronas (fetch ou axios) para conectar os componentes de UI às rotas da API finalizadas em 19/05.
+
+[ ] Sincronização de Estados: Garantir que as informações enviadas pelos formulários (POST/PUT) reflitam imediatamente na tela sem necessidade de recarregar a página (UX moderna).
+
+[ ] Refinamento Mobile-First: Ajustar o comportamento de elementos dinâmicos (como modais e alertas) para que funcionem perfeitamente via toque, evitando sobreposições em telas pequenas.
+
+[ ] Tratamento de Feedback e Erros: Exibir mensagens de carregamento (spinners) e notificações de erro/sucesso claras, orientando o usuário caso a conexão com a API falhe.
