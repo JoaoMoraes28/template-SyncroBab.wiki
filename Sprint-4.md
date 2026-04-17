@@ -5,9 +5,9 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 05/05/2026 | Roteiro de Testes | Planejamento e escrita dos casos de teste para API e interface. |
-> 08/05/2026 | Base de Telas (Desktop) | Implementação do HTML/CSS das telas principais com foco no layout estático. |
+> 08/05/2026 | Base de Telas (Desktop) | Implementação do HTML/CSS e início das funções das telas principais. |
 > 12/05/2026 | Responsividade | Adaptação do layout para dispositivos móveis e tablets). |
-> 15/05/2026 | Desenvolvimento da API | Construção do código back-end, integração com banco e lógica de negócio. |
+> 15/05/2026 | Desenvolvimento da API | Adaptação do layout e lógica de navegação para dispositivos móveis. |
 
 
 ***
@@ -23,7 +23,9 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 
 
 ### 2. Base das Telas
-- 
+- Início das Funções de Tela: Implementar a lógica de abertura de modais, troca de abas e máscaras de inputs (CPF, Telefone).
+- Captura de Dados: Criar os scripts de captura de formulário para preparar o envio dos dados (JSON) para a API futuramente.
+- Estados de Interface: Definir o visual para estados de "carregando" (Spinners/Skeletons) e mensagens de sucesso/erro.
 
 
 ### 3. Responsividade (Mobile-First)
@@ -31,6 +33,6 @@ Objetivo da Sprint: Entregar o roteiro de testes completo, parte das telas do fr
 
 
 ### 4. Desenvolvimento da API
-- Criação das Rotas (Routing): Implementar os endpoints seguindo exatamente o que foi definido no Swagger.
-- Camada de Controller e Lógica: Desenvolver a lógica de processamento dos dados e regras de negócio.
-- Conexão com Banco de Dados (ORM/Query Builder): Implementar a persistência de dados utilizando o Script de Banco criado anteriormente.
+- Navegação Adaptativa: Implementar o funcionamento lógico do menu hambúrguer e barras de ação inferiores (tab bar).
+- Ajuste de Tabelas e Listas: Converter tabelas desktop em listas de cards responsivos para manter a usabilidade em telas pequenas.
+- Homologação Touch: Garantir que todos os botões e funções iniciadas no desktop funcionem via toque sem atrasos (delay).
