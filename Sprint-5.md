@@ -1,7 +1,7 @@
 Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-end estático responsivo com as funcionalidades em funcionamento e a integração com a API completa.
 
 
-## Cronograma de entregas -  Sprint 3
+## Cronograma de entregas -  Sprint 5
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 19/05/2026 | Desenvolvimento da API | Finalização das rotas complexas e integração total com o banco. |
