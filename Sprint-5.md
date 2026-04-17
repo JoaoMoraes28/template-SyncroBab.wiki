@@ -1,4 +1,4 @@
-Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-end estático responsivo com as funcionalidades em funcionamento e telas mobile em funcionamento.
+Objetivo da Sprint: Entregar o desenvolvimento da API completo, telas do front-end estático responsivo com as funcionalidades em funcionamento e a integração com a API completa.
 
 
 ## Cronograma de entregas -  Sprint 3
