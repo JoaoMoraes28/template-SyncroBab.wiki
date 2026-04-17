@@ -1,7 +1,7 @@
 Objetivo da Sprint: Entregar todos os testes completo, sem nenhum erro grave, aplicativo em seu funcionamento normal e entrega do TCC.
 
 
-## Cronograma de entregas -  Sprint 3
+## Cronograma de entregas -  Sprint 6
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 02/05/2026 | Testes | Correção de bugs e validação de segurança. |
