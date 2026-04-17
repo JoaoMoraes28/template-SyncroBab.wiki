@@ -1,7 +1,7 @@
 Objetivo da Sprint: Entregar a modelagem de dados completa e parte das telas do front-end estático responsivo para as principais funcionalidades.
 
 
-## Cronograma de entregas -  Sprint 1
+## Cronograma de entregas -  Sprint 2
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
 > 07/04/2026 | Modelagem Conceitual | Estrutura conceitual do banco de dados, com todas as entidades e relacionamentos. |
