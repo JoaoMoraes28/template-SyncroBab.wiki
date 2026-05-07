@@ -1,10 +1,9 @@
-Objetivo da Sprint: Entregar todos os testes completo, sem nenhum erro grave, aplicativo em seu funcionamento normal e entrega do TCC.
+Objetivo da Sprint: Entregar o aplicativo em seu funcionamento normal e entrega do TCC.
 
 
 ## Cronograma de entregas -  Sprint 6
 > Prazo  |  Atividade |  Descrição  |
 >--------|------------|-------------|
-> 02/05/2026 | Testes | Correção de bugs e validação de segurança. |
 > 05/05/2026 | Aplicativo em funcionamento | Deployment (publicação) e verificação do sistema em ambiente real. |
 > 09/05/2026 e 10/05/2026 | Apresentação do TCC | Finalização dos slides, roteiro e ensaio técnico da demonstração e apresentação oficial perante a banca. |
 
@@ -13,13 +12,6 @@ Objetivo da Sprint: Entregar todos os testes completo, sem nenhum erro grave, ap
 
 
 ## Detalhamento das Tarefas
-
-### 1. Testes
-- Teste Completo: Percorrer todas as jornadas do usuário (cadastrar, editar, excluir, buscar) para garantir que o front-end e o back-end estão em sintonia.
-- Correção de Erros: Identificar e corrigir falhas críticas de lógica ou quebras de layout responsivo que surgiram durante a integração.
-- Validação de Segurança: Verificar se as rotas protegidas da API realmente exigem autenticação e se não há vazamento de dados no console do navegador.
-
-
 ### 2. Aplicativo em funcionamento
 - Ajustes de Produção: Configurar os endereços oficiais da API e as chaves de acesso para o site ir ao ar.
 - Publicação (Deploy): Colocar o site e o servidor na internet
